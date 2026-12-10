@@ -25,7 +25,7 @@ function Projects({ projectsData }) {
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-100">
               Projects
               <span className="block text-xs sm:text-sm font-normal text-blue-400 mt-2 tracking-wide font-mono">
-                // things I've built & shipped
+                // things I've built, researched & engineered
               </span>
             </h2>
             <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-16 sm:w-20 h-0.5 bg-gradient-to-r from-transparent via-blue-500 to-transparent" />
