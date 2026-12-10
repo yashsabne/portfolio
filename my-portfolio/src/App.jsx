@@ -88,44 +88,72 @@ export const educationData = [
 
 
 const projectsData = [
-{
-  id: 1,
-  title: "RentSmart v2",
-  description: "A production-ready real estate platform re-architected into a 7-service microservices architecture. Features JWT authentication, Google OAuth, Redis caching and token blacklisting, MongoDB Atlas Search, personalized property recommendations, a RAG-based AI chatbot, and real-time Socket.IO messaging with online presence, typing indicators, delivery confirmations, and read receipts. Deployed with GitHub Actions CI/CD and Docker, and load tested at 500 concurrent VUs, processing 41K+ requests with a 99.63% success rate.",
-  technologies: ["React", "Node.js", "Express", "MongoDB", "Redis", "Socket.IO", "Docker", "RAG", "GitHub Actions"],
-  image: "https://github.com/yashsabne/rentsmart_v2/blob/main/showcase/home.png?raw=true",
-  liveUrl: "https://rentsmart.fun",
-  githubUrl: "https://github.com/yashsabne/rentsmart_v2"
-},
   {
-    id: 2,
-    title: "LendLink",
-    description: "A secure platform for creating and managing groups, enabling seamless money rotation with advanced and real-time updates.",
-    technologies: ["React", "Node.js", "Express", "Socket.IO","SEO Engineered" ],
-    image: "https://github.com/yashsabne/LendLink/blob/main/Screenshot%202025-01-19%20185520.png?raw=true",
-    liveUrl: "https://lend-link-six.vercel.app",
-    githubUrl: "https://github.com/yashsabne/LendLink"
+    id: 1,
+    title: "RentSmart v2",
+    description: "An AI-powered real estate platform re-architected into a 7-service microservices architecture. Features an AI-powered Property Intelligence System for listing evaluation and feedback, a RAG-based chatbot, personalized property recommendations, MongoDB Atlas Search, secure authentication, Redis caching, and real-time Socket.IO messaging. Automated CI/CD using GitHub Actions and Docker, with load testing at 500 concurrent VUs, processing 41K+ requests with a 99.63% success rate.",
+    technologies: [
+      "React", "Node.js", "Express", "MongoDB",
+      "Redis", "Socket.IO", "Docker", "LLMs",
+      "RAG", "Generative AI", "GitHub Actions"
+    ],
+    image: "https://github.com/yashsabne/rentsmart_v2/blob/main/showcase/home.png?raw=true",
+    liveUrl: "https://rentsmart.fun",
+    githubUrl: "https://github.com/yashsabne/rentsmart_v2"
   },
-    {
-    id: 3,
-    title: "Kashvi (GWOC Final)",
-    description: "A comprehensive e-commerce platform developed during Google Winter of Code, featuring a user-friendly interface and robust backend.",
-    technologies: ["React", "Node.js", "MongoDB", "Express"],
-    image: "https://github.com/yashsabne/kashvi_GWOC_final/blob/main/products.png?raw=true",
-    liveUrl: "https://kashvi-online-store.vercel.app", 
-    githubUrl: "https://github.com/yashsabne/kashvi_GWOC_final"
+  {
+    id: 5,
+    title: "Detection of Schizophrenia Using EEG Signals",
+    description: "A final-year machine learning research project focused on schizophrenia classification using multichannel EEG time-series data across Moscow, Poland, and Kaggle datasets. Implements digital signal preprocessing, Multivariate Variational Mode Decomposition (MVMD), Hjorth-based feature extraction, and MLP-based classification. Evaluates model performance through segment-wise and patient-wise cross-validation, statistical analysis, confusion matrices, and ROC-AUC.",
+    technologies: [
+      "Python", "NumPy", "Pandas", "SciPy",
+      "Scikit-learn", "TensorFlow", "Keras",
+      "Matplotlib", "MVMD", "Signal Processing",
+      "Machine Learning"
+    ],
+    image: "/images/eeg-schizophrenia.png",
+    liveUrl: null,
+    githubUrl: null
   },
   {
     id: 4,
     title: "StratEngine",
-    description: "A strategic game engine combining frontend and backend technologies with a Python-based engine for dynamic gameplay.",
-    technologies: ["React", "Node.js", "Python","Flask", "JavaScript"],
+    description: "A machine learning-powered predictive analytics prototype designed to analyse historical sales data and generate data-driven business insights. Implements CSV-based data ingestion, time-series forecasting using Prophet, pricing prediction using Linear Regression, and interactive data visualization. Built with a modular architecture integrating a React frontend, Node.js backend, and Python-based analytics engine.",
+    technologies: [
+      "Python", "Pandas", "NumPy", "Scikit-learn",
+      "Prophet", "Linear Regression", "Flask",
+      "React", "Node.js", "Express",
+      "Time-Series Forecasting"
+    ],
     image: "https://github.com/yashsabne/stratEngine/blob/main/Screenshot%202025-05-24%20153435.png?raw=true",
-    liveUrl: "https://strat-engine.vercel.app",
+    liveUrl: null,
     githubUrl: "https://github.com/yashsabne/stratEngine"
+  },
+  {
+    id: 2,
+    title: "LendLink",
+    description: "A collaborative financial platform based on the Rotating Savings and Credit Association (ROSCA) model. Enables users to create and manage financial groups, automate contribution tracking, process payments, and distribute pooled funds through a custom fair-rotation winner-selection algorithm. Features secure authentication, real-time communication, and automated notifications.",
+    technologies: [
+      "React", "Node.js", "Express", "MongoDB",
+      "Socket.IO", "Razorpay", "REST APIs", "JWT"
+    ],
+    image: "https://github.com/yashsabne/LendLink/blob/main/Screenshot%202025-01-19%20185520.png?raw=true",
+    liveUrl: "https://lend-link-six.vercel.app",
+    githubUrl: "https://github.com/yashsabne/LendLink"
+  },
+  {
+    id: 3,
+    title: "Kashvi (GWOC Final)",
+    description: "A full-stack e-commerce platform developed during Google Winter of Code, featuring product discovery, advanced filtering, inventory management, secure authentication, shopping cart, checkout, and Razorpay payment integration. Includes an administrative dashboard for managing products and customer orders.",
+    technologies: [
+      "React", "Node.js", "MongoDB", "Express",
+      "Redux Toolkit", "Razorpay", "Cloudinary", "JWT"
+    ],
+    image: "https://github.com/yashsabne/kashvi_GWOC_final/blob/main/products.png?raw=true",
+    liveUrl: "https://kashvi-online-store.vercel.app",
+    githubUrl: "https://github.com/yashsabne/kashvi_GWOC_final"
   }
 ];
-  
 
 function App() { 
   const [menuOpen, setMenuOpen] = useState(false);
