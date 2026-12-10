@@ -186,7 +186,12 @@ function ProjectCard({ project, index, total }) {
               <span className="w-2.5 h-2.5 rounded-full bg-yellow-400/70" />
               <span className="w-2.5 h-2.5 rounded-full bg-green-400/70" />
               <span className="ml-3 flex-1 truncate rounded-md bg-gray-950/80 px-3 py-1 font-mono text-[11px] text-gray-500">
-                {project.liveUrl ? getHost(project.liveUrl) : "localhost:3000"}
+                {project.liveUrl
+  ? getHost(project.liveUrl)
+  : project.githubUrl
+    ? getHost(project.githubUrl)
+    : "Academic Research Project"}
+                
               </span>
             </div>
 
