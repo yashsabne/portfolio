@@ -97,7 +97,7 @@ const projectsData = [
       "Redis", "Socket.IO", "Docker", "LLMs",
       "RAG", "Generative AI", "GitHub Actions"
     ],
-    image: "https://github.com/yashsabne/rentsmart_v2/blob/main/showcase/home.png?raw=true",
+    image: "/img/rentsmart.svg",
     liveUrl: "https://rentsmart.fun",
     githubUrl: "https://github.com/yashsabne/rentsmart_v2"
   },
@@ -111,7 +111,7 @@ const projectsData = [
       "Matplotlib", "MVMD", "Signal Processing",
       "Machine Learning"
     ],
-    image: "/images/eeg-schizophrenia.png",
+    image: "/img/sz.svg",
     liveUrl: null,
     githubUrl: null
   },
@@ -125,7 +125,7 @@ const projectsData = [
       "React", "Node.js", "Express",
       "Time-Series Forecasting"
     ],
-    image: "https://github.com/yashsabne/stratEngine/blob/main/Screenshot%202025-05-24%20153435.png?raw=true",
+    image: "/img/strat.svg",
     liveUrl: null,
     githubUrl: "https://github.com/yashsabne/stratEngine"
   },
@@ -137,7 +137,7 @@ const projectsData = [
       "React", "Node.js", "Express", "MongoDB",
       "Socket.IO", "Razorpay", "REST APIs", "JWT"
     ],
-    image: "https://github.com/yashsabne/LendLink/blob/main/Screenshot%202025-01-19%20185520.png?raw=true",
+    image: "/img/lendlink.svg",
     liveUrl: "https://lend-link-six.vercel.app",
     githubUrl: "https://github.com/yashsabne/LendLink"
   },
@@ -149,7 +149,7 @@ const projectsData = [
       "React", "Node.js", "MongoDB", "Express",
       "Redux Toolkit", "Razorpay", "Cloudinary", "JWT"
     ],
-    image: "https://github.com/yashsabne/kashvi_GWOC_final/blob/main/products.png?raw=true",
+    image: "/img/kashvi.svg",
     liveUrl: "https://kashvi-online-store.vercel.app",
     githubUrl: "https://github.com/yashsabne/kashvi_GWOC_final"
   }
